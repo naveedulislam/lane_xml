@@ -24,4 +24,7 @@ listed; they are in the git history. Page is the printed page.
 | ub0.xml | 184 | n2212 | ابرد إِلْيَهِ | ابرد إِلَيْهِ | Differs from print | The print has the sukun on the ل and the fatha on the ى. Corrected on the word of Naveed, 2026-12-29. |
 | ub0.xml | 207 | تَبَشَّرَ (form 5, no id) | see , latter part | see, latter part | Kept as print, unverified | The print has a gap after "see"; the reference is missing. Probably "see 1, latter part" is meant, as at the end of form 4. |
 | ub0.xml | 214 | n2698 | فَآسْتَبْضِعِى | فَآسْتَبْضِعِى | Kept as print, unverified | The print has a madda on the alif; a wasla is expected: فَٱسْتَبْضِعِى. |
+| ub0.xml | 223 | n2841 | لَا بَنْبَعِثُ | لَا بَنْبَعِثُ | Kept as print, unverified | The print has one dot under the first letter; يَنْبَعِثُ is expected ("he will not become roused"). |
+| ub0.xml | 226 | n2874 | مَا أَتْتُمْ مِنَّا بِبَعَدٍ | مَا أَنْتُمْ مِنَّا بِبَعَدٍ | Differs from print | The print has two dots over the second letter; the same phrase just before has أَنْتُمْ. |
+| ub0.xml | 230 | n2935 | حُبُّ | حُبُّ | Kept as print, unverified | "contr. of حُبُّ". The print has a single damma; حُبٌّ is expected. |
 | ub0.xml | 234 | n3001 | πυξος | πυξος | Kept as print, unverified | The print has no accent; πύξος is expected. |
