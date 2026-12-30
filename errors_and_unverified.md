@@ -30,5 +30,5 @@ listed; they are in the git history. Page is the printed page.
 | ub0.xml | 233 | n2973 | خَرَجَ بَقَاقُةُ | خَرَجَ بَقَاقُةُ | Kept as print, unverified | The print has a ة with two dots; بَقَاقُهُ is expected ("its plants"). |
 | ub0.xml | 234 | n3001 | πυξος | πυξος | Kept as print, unverified | The print has no accent; πύξος is expected. |
 | ub0.xml | 241 | n3073 | قَتَخ | قَتَخ | Kept as print, unverified | The print has two dots on the first letter; فَتَخ is expected (rings worn on the fingers or toes). |
-| ub0.xml | 259 | n3331 | قَعَلَّلٌ | قَعَلَّلٌ | Kept as print, unverified | The print has two dots over the first letter; فَعَلَّلٌ is expected (the measure). |
+| ub0.xml | 259 | n3331 | قَعَلَّلٌ | فَعَلَّلٌ | Differs from print | The print has two dots over the first letter; the measure is meant. Corrected on the word of Naveed, 2026-12-29. |
 | ub0.xml | 264 | n3390 | accusely falsely | accusely falsely | Kept as print, unverified | "accuses falsely" is expected ("who calumniates, slanders, or accuses falsely"). |
