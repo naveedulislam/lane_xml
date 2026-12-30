@@ -17,6 +17,7 @@ listed; they are in the git history. Page is the printed page.
 | ub0.xml | 153 | n1779 | أَفَضَيْتُ إِلَيْكَ | أَفَضَيْتُ إِلَيْكَ | Kept as print, unverified | The print has a fatha on the ف; أَفْضَيْتُ is expected. |
 | ub0.xml | 154 | n1793 | جَسْبُكَ | جَسْبُكَ | Kept as print, unverified | The print has a dot under the first letter; حَسْبُكَ is expected ("Sufficient for thee"). |
 | ub0.xml | 158 | n1863 | خَظٌّ | خَظٌّ | Kept as print, unverified | The print has a dot over the first letter; حَظٌّ is expected. |
+| ub0.xml | 161 | n1929 | بدَدَةٌ | بَدَدَةٌ | Differs from print, unverified | Plural of بُدٌّ "An idol". The print has no vowel on the ب (checked by Naveed in the printed book, 2026-12-29). The XML has a fatha and was left as it is; the proofreader proposed بِدَدَةٌ. |
 | ub0.xml | 169 | n2017 | العِقَابُ | العِقَابُ | Kept as print, unverified | First line of the verse. The print has a kasra under the ع, as in Lane's "El-'Iḳáb". In the scanned copy a damma is added by hand, with the note "[acc. to the O in art. عقب]", so العُقَابُ may be meant. |
 | ub0.xml | 182 | n2202 | kaving in it no seed-produce | having in it no seed-produce | Differs from print | Misprint for "having". |
 | ub0.xml | 184 | n2212 | aor (بَرَدَ "He filed") | aor. | Differs from print | The period is missing in the print. |
