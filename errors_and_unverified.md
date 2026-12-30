@@ -29,3 +29,4 @@ listed; they are in the git history. Page is the printed page.
 | ub0.xml | 230 | n2935 | حُبُّ | حُبُّ | Kept as print, unverified | "contr. of حُبُّ". The print has a single damma; حُبٌّ is expected. |
 | ub0.xml | 233 | n2973 | خَرَجَ بَقَاقُةُ | خَرَجَ بَقَاقُةُ | Kept as print, unverified | The print has a ة with two dots; بَقَاقُهُ is expected ("its plants"). |
 | ub0.xml | 234 | n3001 | πυξος | πυξος | Kept as print, unverified | The print has no accent; πύξος is expected. |
+| ub0.xml | 241 | n3073 | قَتَخ | قَتَخ | Kept as print, unverified | The print has two dots on the first letter; فَتَخ is expected (rings worn on the fingers or toes). |
