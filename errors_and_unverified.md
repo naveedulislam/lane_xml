@@ -22,4 +22,5 @@ listed; they are in the git history. Page is the printed page.
 | ub0.xml | 182 | n2202 | kaving in it no seed-produce | having in it no seed-produce | Differs from print | Misprint for "having". |
 | ub0.xml | 184 | n2212 | aor (بَرَدَ "He filed") | aor. | Differs from print | The period is missing in the print. |
 | ub0.xml | 184 | n2212 | ابرد إِلْيَهِ | ابرد إِلَيْهِ | Differs from print | The print has the sukun on the ل and the fatha on the ى. Corrected on the word of Naveed, 2026-12-29. |
+| ub0.xml | 207 | تَبَشَّرَ (form 5, no id) | see , latter part | see, latter part | Kept as print, unverified | The print has a gap after "see"; the reference is missing. Probably "see 1, latter part" is meant, as at the end of form 4. |
 | ub0.xml | 234 | n3001 | πυξος | πυξος | Kept as print, unverified | The print has no accent; πύξος is expected. |
