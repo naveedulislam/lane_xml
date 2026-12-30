@@ -14,4 +14,7 @@ listed; they are in the git history. Page is the printed page.
 | ub0.xml | 145 | n1665 | بَأّٓرٌ | بَأّٓرٌ | Kept as print, unverified | The print has a madda above the shadda, an unusual combination. The madda is written as U+0653 after the shadda, in the headword and in `key`. Not mentioned in Lane's errata (Part 6 PDF, page 43; checked by Naveed). |
 | ub0.xml | 146 | n1671 | عَسَىَ الغُوَيْرُ أَبْؤُسًا | عَسَىَ الغُوَيْرُ أَبْؤُسًا | Kept as print, unverified | The print has a fatha on the final ى; عَسَى is expected. |
 | ub0.xml | 149 | n1703 | aor (first line of the entry) | aor. | Differs from print | The period is missing in the print. |
+| ub0.xml | 153 | n1779 | أَفَضَيْتُ إِلَيْكَ | أَفَضَيْتُ إِلَيْكَ | Kept as print, unverified | The print has a fatha on the ف; أَفْضَيْتُ is expected. |
+| ub0.xml | 154 | n1793 | جَسْبُكَ | جَسْبُكَ | Kept as print, unverified | The print has a dot under the first letter; حَسْبُكَ is expected ("Sufficient for thee"). |
+| ub0.xml | 158 | n1863 | خَظٌّ | خَظٌّ | Kept as print, unverified | The print has a dot over the first letter; حَظٌّ is expected. |
 | ub0.xml | 234 | n3001 | πυξος | πυξος | Kept as print, unverified | The print has no accent; πύξος is expected. |
