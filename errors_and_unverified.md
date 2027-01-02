@@ -42,3 +42,13 @@ listed; they are in the git history. Page is the printed page.
 | ut0.xml | 320 | n4154 | flesh-me.., | flesh-meat, | Differs from print | The end of "meat" is broken in the print. |
 | ut0.xml | 322 | n4180 | قِرْصَادٌ | قِرْصَادٌ | Kept as print, unverified | The print has two dots; فِرْصَادٌ (mulberry) is expected. |
 | ut0.xml | 325 | n4255 | تَامُهُ | تَامُهُ | Kept as print, unverified | The print has a damma on the م; تَامَهُ is expected. |
+| uv0.xml | 327 | n4282 | ثَأْتَأَ بِالتَّيْسِ | ثَأْتَأَ بِالتَّيْسِ | Kept as print, unverified | The print has two dots on the second letter; ثَأْثَأَ is expected. |
+| uv0.xml | 328 | n4299 | ثُبُرتٌ | ثُبُرتٌ | Kept as print, unverified | ثُبُوتٌ is expected. |
+| uv0.xml | 329 | n4302 | طَعَنَهُ قَأَثْبَتَ | طَعَنَهُ فَأَثْبَتَ | Differs from print | The print has two dots; فَأَثْبَتَ is meant. |
+| uv0.xml | 329 | n4302 | حُحَّتَهُ | حُحَّتَهُ | Kept as print, unverified | No dot in the print; حُجَّتَهُ is expected. |
+| uv0.xml | 331 | n4341 | أَثْبِيَّةٌ | أَثْبِيَّةٌ | Kept as print, unverified | The print has a fatha; أُثْبِيَّةٌ is expected (of the measure أُفْعُولَةٌ). |
+| uv0.xml | 347 | n4621 | ثَلِيتٌ | ثَلِيتٌ | Kept as print, unverified | The print has two dots on the last letter; ثَلِيثٌ is expected. |
+| uv0.xml | 348 | n4621 | ثليت | ثليث | Differs from print | The print has two dots on the last letter; ثليث is meant. |
+| uv0.xml | 349 | n4640 | مَتْلَثٌ | مَتْلَثٌ | Kept as print, unverified | The print has two dots on the second letter; مَثْلَثٌ is expected. |
+| uv0.xml | 350 | n4663 | ثَمَّتْةُ | ثَمَّتْةُ | Kept as print, unverified | The print has two dots on the last letter; ثَمَّتْهُ is expected. |
+| uv0.xml | 351 | n4666 | وَلَا رُمُّ | وَلَا رُمُّ | Kept as print, unverified | The print has a single damma; رُمٌّ is expected, like ثُمٌّ before it. |
