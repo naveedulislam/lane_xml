@@ -53,3 +53,8 @@ listed; they are in the git history. Page is the printed page.
 | uv0.xml | 350 | n4663 | ثَمَّتْةُ | ثَمَّتْةُ | Kept as print, unverified | The print has two dots on the last letter; ثَمَّتْهُ is expected. |
 | uv0.xml | 351 | n4666 | وَلَا رُمُّ | وَلَا رُمُّ | Kept as print, unverified | The print has a single damma; رُمٌّ is expected, like ثُمٌّ before it. |
 | uv0.xml | 359 | n4777 | ثَالِتُ ثَلَاثَةٍ | ثَالِتُ ثَلَاثَةٍ | Kept as print, unverified | The print has two dots on the last letter; ثَالِثُ is expected. |
+| uj0.xml | 381 | n5099 | جَجْدٌ | جَجْدٌ | Kept as print, unverified | The print has a dot in the second letter; جَحْدٌ is expected. |
+| uj0.xml | 381 | n5103 | حَجَرَ | حَجَرَ | Kept as print, unverified | The first two letters are changed about; جَحَرَ is expected. |
+| uj0.xml | 385 | n5161 | جُدٌّونَ | جُدٌّونَ | Kept as print, unverified | The print has a tanween on the د; جُدُّونَ is expected. |
+| uj0.xml | 406 | n5477 | رَأَيَتُ | رَأَيَتُ | Kept as print, unverified | The print has a fatha on the ى; رَأَيْتُ is expected. |
+| uj0.xml | 410 | n5551 | حَرَعٌ | حَرَعٌ | Kept as print, unverified | No dot in the print; جَرَعٌ is expected. |
