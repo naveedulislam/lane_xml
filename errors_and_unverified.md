@@ -62,3 +62,5 @@ listed; they are in the git history. Page is the printed page.
 | uj0.xml | 424 | n5803 | قَٱنْحَرْهَا | قَٱنْحَرْهَا | Kept as print, unverified | The print has two dots; فَٱنْحَرْهَا is expected. |
 | uj0.xml | 425 | n5803 | مَشَّقَةٌ | مَشَّقَةٌ | Kept as print, unverified | The print has the shadda on the ش; مَشَقَّةٌ is expected. |
 | uj0.xml | 431 | n5947 | يَجِفٌّ | يَجِفٌّ | Kept as print, unverified | The print has a tanween; يَجِفُّ is expected. |
+| uj0.xml | 443 | n6125 | فَعَدَ مُتَرَبِّعًا | فَعَدَ مُتَرَبِّعًا | Kept as print, unverified | The print has one dot; قَعَدَ is expected. |
+| uj0.xml | 447 | n6187 | She mas shown | She mas shown | Kept as print, unverified | The print has mas; was is expected. |
