@@ -35,3 +35,4 @@ listed; they are in the git history. Page is the printed page.
 | ub0.xml | 282 | n3624 | تَبْيِضٌ | تَبْيِيضٌ | Differs from print | The type is broken in the print: a gap stands where the second ي should be. |
 | ub0.xml | 287 | n3667 | وَيُقَرِّقُ | وَيُقَرِّقُ | Kept as print, unverified | The print has two dots; وَيُفَرِّقُ is expected ("scatter and disperse"). |
 | ub0.xml | 287 | n3667 | تُدْنُو | تُدْنُو | Kept as print, unverified | The print has a damma on the ت; تَدْنُو is expected. |
+| ut0.xml | 298 | n3787 | هٰدَا تُحَيْتَ هٰذَا | هٰدَا تُحَيْتَ هٰذَا | Kept as print, unverified | The print has no dot over the third letter of the first word; هٰذَا is expected, as at the end of the phrase. |
