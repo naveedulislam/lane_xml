@@ -36,3 +36,9 @@ listed; they are in the git history. Page is the printed page.
 | ub0.xml | 287 | n3667 | وَيُقَرِّقُ | وَيُقَرِّقُ | Kept as print, unverified | The print has two dots; وَيُفَرِّقُ is expected ("scatter and disperse"). |
 | ub0.xml | 287 | n3667 | تُدْنُو | تُدْنُو | Kept as print, unverified | The print has a damma on the ت; تَدْنُو is expected. |
 | ut0.xml | 298 | n3787 | هٰدَا تُحَيْتَ هٰذَا | هٰدَا تُحَيْتَ هٰذَا | Kept as print, unverified | The print has no dot over the third letter of the first word; هٰذَا is expected, as at the end of the phrase. |
+| ut0.xml | 303 | n3888 | trad,, | trad,, | Kept as print, unverified | A doubled comma; "trad.," is expected. |
+| ut0.xml | 313 | n4041 | be no [?]ore; | be no more; | Differs from print | The first letter of "more" is broken in the print. |
+| ut0.xml | 318 | n4131 | هَسْتَبْرْ | هَسْتَبْرْ | Kept as print, unverified | The mark over the ب has a broken top; read as a sukoon, not a damma. |
+| ut0.xml | 320 | n4154 | flesh-me.., | flesh-meat, | Differs from print | The end of "meat" is broken in the print. |
+| ut0.xml | 322 | n4180 | قِرْصَادٌ | قِرْصَادٌ | Kept as print, unverified | The print has two dots; فِرْصَادٌ (mulberry) is expected. |
+| ut0.xml | 325 | n4255 | تَامُهُ | تَامُهُ | Kept as print, unverified | The print has a damma on the م; تَامَهُ is expected. |
