@@ -52,3 +52,4 @@ listed; they are in the git history. Page is the printed page.
 | uv0.xml | 349 | n4640 | مَتْلَثٌ | مَتْلَثٌ | Kept as print, unverified | The print has two dots on the second letter; مَثْلَثٌ is expected. |
 | uv0.xml | 350 | n4663 | ثَمَّتْةُ | ثَمَّتْةُ | Kept as print, unverified | The print has two dots on the last letter; ثَمَّتْهُ is expected. |
 | uv0.xml | 351 | n4666 | وَلَا رُمُّ | وَلَا رُمُّ | Kept as print, unverified | The print has a single damma; رُمٌّ is expected, like ثُمٌّ before it. |
+| uv0.xml | 359 | n4777 | ثَالِتُ ثَلَاثَةٍ | ثَالِتُ ثَلَاثَةٍ | Kept as print, unverified | The print has two dots on the last letter; ثَالِثُ is expected. |
