@@ -58,3 +58,5 @@ listed; they are in the git history. Page is the printed page.
 | uj0.xml | 385 | n5161 | جُدٌّونَ | جُدٌّونَ | Kept as print, unverified | The print has a tanween on the د; جُدُّونَ is expected. |
 | uj0.xml | 406 | n5477 | رَأَيَتُ | رَأَيَتُ | Kept as print, unverified | The print has a fatha on the ى; رَأَيْتُ is expected. |
 | uj0.xml | 410 | n5551 | حَرَعٌ | حَرَعٌ | Kept as print, unverified | No dot in the print; جَرَعٌ is expected. |
+| uj0.xml | 422 | n5756 | جَزَاهَ كَذَا | جَزَاهَ كَذَا | Kept as print, unverified | The print has a fatha on the ه; جَزَاهُ is expected. |
+| uj0.xml | 424 | n5803 | قَٱنْحَرْهَا | قَٱنْحَرْهَا | Kept as print, unverified | The print has two dots; فَٱنْحَرْهَا is expected. |
